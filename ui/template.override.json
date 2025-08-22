@@ -1,0 +1,30 @@
+{
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "fonts": {
+    "body": {
+      "size": 43,
+      "align": "center",
+      "font": "Noto Sans KR",
+      "color": "white"
+    }
+  },
+  "layout": {
+    "body": {
+      "bottom_margin": 80,
+      "line_spacing": 8,
+      "wrap_width": 36
+    }
+  },
+  "text_bg": {
+    "enabled": true,
+    "color": "pink",
+    "opacity": 0.55,
+    "pad": {
+      "x": 64,
+      "y": 16
+    }
+  }
+}

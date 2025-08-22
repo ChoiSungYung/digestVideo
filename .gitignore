@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+
+# Virtual env
+.venv/
+venv/
+ENV/
+
+# Node
+ui/node_modules/
+ui/.vite/
+ui/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs/Temp
+*.mp4
+previews/
+out.filled.gui.tmp.json
+out.filled.json
+out.json
+*.log
+
+

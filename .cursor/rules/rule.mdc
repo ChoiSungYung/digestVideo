@@ -1,0 +1,6 @@
+---
+description:
+globs:
+alwaysApply: false
+---
+모든 파이썬 라이브러리는 .venv안에서 실행된다
